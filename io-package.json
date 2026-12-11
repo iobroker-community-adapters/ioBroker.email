@@ -29,19 +29,6 @@
         "uk": "Виправлено збірку блоку правил (бракувало залежностей Emotion для MUI 9) та лінт у CI",
         "zh-cn": "修复了规则块的构建（缺少 MUI 9 所需的 Emotion 依赖）和 CI lint"
       },
-      "3.1.1": {
-        "en": "Adapter requires node.js >= 22.19.0, admin >= 8.1.0 and js-controller >= 7.2.4 now\nDependencies have been updated",
-        "de": "Adapter benötigt jetzt node.js >= 22.19.0, admin >= 8.1.0 und js-controller >= 7.2.4\nAbhängigkeiten wurden aktualisiert",
-        "ru": "Теперь для адаптера требуется node.js >= 22.19.0, администратор >= 8.1.0 и js-контроллер >= 7.2.4\nЗависимости обновлены",
-        "pt": "Agora o adaptador exige node.js >= 22.19.0, admin >= 8.1.0 e js-controller >= 7.2.4\nAs dependências foram atualizadas",
-        "nl": "Voor de adapter is nu node.js >= 22.19.0, admin >= 8.1.0 en js-controller >= 7.2.4 vereist\nAfhankelijkheden zijn bijgewerkt",
-        "fr": "L'adaptateur nécessite node.js >= 22.19.0, admin >= 8.1.0 et js-controller >= 7.2.4 now\nLes dépendances ont été mises à jour",
-        "it": "Adapter richiede node.js >= 22.19.0, admin >= 8.1.0 e js-controller >= 7.2.4 ora\nLe dipendenze sono aggiornate",
-        "es": "El adaptador necesita node.js >= 22.19.0, admin >= 8.1.0 y js-controller >= 7.2.4 ahora\nSe han actualizado las dependencias",
-        "pl": "Adapter wymaga teraz node.js >= 22.19.0, admin >= 8.1.0 i js-controller >= 7.2.4\nZależności zostały zaktualizowane",
-        "uk": "Адаптер вимагає node.js >= 22.19.0, адміністратор> = 8.1.0 і js-контролер> = 7.2.4 зараз\nЗалежності оновлено",
-        "zh-cn": "适配器现在需要 node.js >= 22.19.0、管理员 >= 8.1.0 和 js-controller >= 7.2.4\n依赖关系已更新"
-      },
       "3.1.0": {
         "en": "Migrated the build script (`tasks.js` => `tasks.mts`) to TypeScript\nMigrated blockly to TypeScript\nFixed Office365: emails sent from scripts or other adapters failed after the first email, because the access token was not refreshed (#653)\nA selected service has now priority over the stored host and port\nFixed the translations of the settings dialog and added Ukrainian to the Blockly block\nThe password is stored encrypted now and is not readable by other adapters. An existing password is encrypted automatically on the first start (#715)\nRenamed the option \"Ignore SSL certificate errors\" to \"Check SSL certificate\", because that is what it actually does\nRemoved the unused dependency `googleapis`",
         "de": "Build-Skript (`tasks.js` => `tasks.mts`) zu TypeScript migriert\nBlockweise zu TypeScript migriert\nOffice365 behoben: E-Mails von Skripten oder Adaptern schlugen nach der ersten E-Mail fehl, da das Zugriffstoken nicht aktualisiert wurde (#653)\nEin ausgewählter Dienst hat nun Vorrang vor Host und Port\nDie Einstellungen wurden korrigiert und Ukrainisch zum Blockly-Block hinzugefügt\nDas Passwort ist jetzt verschlüsselt und für andere Adapter unlesbar. Ein Passwort wird beim ersten Start automatisch verschlüsselt (#715)\nDie Option „SSL-Fehler ignorieren“ in „SSL-Zertifikat prüfen“ umbenannt, weil es genau das tut\nUngenutzte Googleapis-Suche entfernt",
