@@ -123,7 +123,8 @@
     "supportedMessages": {
       "custom": true,
       "notifications": true,
-      "help": true
+      "help": true,
+      "health": true
     },
     "readme": "https://github.com/iobroker-community-adapters/ioBroker.email/blob/master/README.md",
     "enabled": true,

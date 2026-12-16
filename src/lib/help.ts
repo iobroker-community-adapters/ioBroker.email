@@ -9,6 +9,7 @@ export const COMMANDS: { command: string; write: boolean }[] = [
     { command: 'send', write: true },
     { command: 'sendNotification', write: true },
     { command: 'authMicrosoft', write: false },
+    { command: 'getHealth', write: false },
 ];
 
 export const HELP = `ioBroker.email: sends emails through the SMTP account of the settings (a service such as Gmail, Office365, web.de,
@@ -31,6 +32,8 @@ Commands (sendTo email.0):
 - sendNotification: for the notification-manager (sends the notification to the recipient of the settings);
   answer {sent, error?}.
 - help: this text and the list of commands {help, commands: [{command, write}]}.
+- getHealth {lang?}: for the system health of admin: what is wrong now, e.g. that the last email failed;
+  answer [{check, severity, lens, title, message}] (empty if all is well).
 - authMicrosoft: for the settings (login to Office365), not for agents.
 
 How to talk to the user:
