@@ -14,6 +14,7 @@ const adapter_core_1 = require("@iobroker/adapter-core");
 const nodemailer_1 = require("nodemailer");
 const TokenRefresher_1 = require("./lib/TokenRefresher");
 const help_1 = require("./lib/help");
+const health_1 = require("./lib/health");
 const OAUTH_URL = 'https://oauth2.iobroker.in/microsoft';
 class EmailAdapter extends adapter_core_1.Adapter {
     emailTransport = null;
@@ -21,6 +22,8 @@ class EmailAdapter extends adapter_core_1.Adapter {
     lastMessageText = '';
     systemLang = 'en';
     microsoftToken;
+    /** The last email sent with the settings of the instance failed: for the system health of admin */
+    lastSendError = null;
     constructor(options = {}) {
         super({
             ...options,
@@ -43,6 +46,18 @@ class EmailAdapter extends adapter_core_1.Adapter {
             // A description of all commands for AI agents and scripts
             if (obj.callback) {
                 this.sendTo(obj.from, obj.command, { help: help_1.HELP, commands: help_1.COMMANDS }, obj.callback);
+            }
+        }
+        else if (obj?.command === 'getHealth') {
+            // The system health of admin asks what is wrong now: answered from memory
+            if (obj.callback) {
+                const findings = (0, health_1.healthFindings)({
+                    microsoftLogin: this.config.transportOptions.service === 'Office365'
+                        ? this.microsoftToken?.getLoginStatus()
+                        : undefined,
+                    sendError: this.lastSendError,
+                });
+                this.sendTo(obj.from, obj.command, findings, obj.callback);
             }
         }
         else if (obj?.command === 'send') {
@@ -186,7 +201,26 @@ ${readableInstances.join('\n')}
             }
         }
     }
+    /**
+     * Sends an email. The result of an email with the settings of the instance (no options) is kept for the system
+     * health of admin: options of a script are not the problem of the instance.
+     */
     async sendEmail(options, message) {
+        try {
+            const response = await this.transmitEmail(options, message);
+            if (!options) {
+                this.lastSendError = null;
+            }
+            return response;
+        }
+        catch (error) {
+            if (!options) {
+                this.lastSendError = { error: error instanceof Error ? error.message : String(error), ts: Date.now() };
+            }
+            throw error;
+        }
+    }
+    async transmitEmail(options, message) {
         message ||= {};
         const useStandardTransport = !options;
         // Work on a copy: the service rewrite below must not modify the instance configuration,
