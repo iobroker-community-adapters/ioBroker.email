@@ -18,6 +18,8 @@ export class TokenRefresher {
     private readonly url: string;
     private readonly readyPromise: Promise<void>;
     private readonly name: string;
+    /** The tokens were read from the state */
+    private loaded = false;
 
     constructor(adapter: ioBroker.Adapter, stateName: string, oauthURL: string) {
         this.adapter = adapter;
@@ -26,6 +28,7 @@ export class TokenRefresher {
         this.name = stateName.replace('info.', '').replace('Tokens', '').replace('tokens', '');
 
         this.readyPromise = this.adapter.getStateAsync(this.stateName).then(state => {
+            this.loaded = true;
             if (state) {
                 this.accessToken = JSON.parse(state.val as string);
                 if (
@@ -66,6 +69,28 @@ export class TokenRefresher {
                 }
             }
         }
+    }
+
+    /**
+     * Whether the login works, for the system health of admin. An expired access token is not refreshed any more,
+     * so it needs a new login as well.
+     *
+     * @returns `undefined` while the tokens are not read yet
+     */
+    getLoginStatus(): 'valid' | 'missing' | 'expired' | undefined {
+        if (!this.loaded) {
+            return undefined;
+        }
+        if (!this.accessToken?.access_token || !this.accessToken.refresh_token) {
+            return 'missing';
+        }
+        if (
+            !this.accessToken.access_token_expires_on ||
+            new Date(this.accessToken.access_token_expires_on).getTime() < Date.now()
+        ) {
+            return 'expired';
+        }
+        return 'valid';
     }
 
     async getAccessToken(): Promise<string | undefined> {

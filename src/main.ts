@@ -17,7 +17,17 @@ import type {
 import { createTransport, type Transporter } from 'nodemailer';
 import { TokenRefresher } from './lib/TokenRefresher';
 import { COMMANDS, HELP } from './lib/help';
+import { healthFindings } from './lib/health';
 const OAUTH_URL = 'https://oauth2.iobroker.in/microsoft';
+
+type EmailMessage =
+    | {
+          from?: string;
+          to?: string;
+          subject?: string;
+          text?: string;
+      }
+    | string;
 
 export class EmailAdapter extends Adapter {
     declare public config: EmailAdapterConfig;
@@ -26,6 +36,8 @@ export class EmailAdapter extends Adapter {
     private lastMessageText = '';
     private systemLang: ioBroker.Languages = 'en';
     private microsoftToken: TokenRefresher | undefined;
+    /** The last email sent with the settings of the instance failed: for the system health of admin */
+    private lastSendError: { error: string; ts: number } | null = null;
 
     public constructor(options: Partial<AdapterOptions> = {}) {
         super({
@@ -52,6 +64,18 @@ export class EmailAdapter extends Adapter {
             // A description of all commands for AI agents and scripts
             if (obj.callback) {
                 this.sendTo(obj.from, obj.command, { help: HELP, commands: COMMANDS }, obj.callback);
+            }
+        } else if (obj?.command === 'getHealth') {
+            // The system health of admin asks what is wrong now: answered from memory
+            if (obj.callback) {
+                const findings = healthFindings({
+                    microsoftLogin:
+                        this.config.transportOptions.service === 'Office365'
+                            ? this.microsoftToken?.getLoginStatus()
+                            : undefined,
+                    sendError: this.lastSendError,
+                });
+                this.sendTo(obj.from, obj.command, findings, obj.callback);
             }
         } else if (obj?.command === 'send') {
             this.processMessage(obj).catch(error => this.log.error(`Cannot process message: ${error}`));
@@ -211,17 +235,26 @@ ${readableInstances.join('\n')}
         }
     }
 
-    async sendEmail(
-        options: EmailTransportOptions | null,
-        message:
-            | {
-                  from?: string;
-                  to?: string;
-                  subject?: string;
-                  text?: string;
-              }
-            | string,
-    ): Promise<string> {
+    /**
+     * Sends an email. The result of an email with the settings of the instance (no options) is kept for the system
+     * health of admin: options of a script are not the problem of the instance.
+     */
+    async sendEmail(options: EmailTransportOptions | null, message: EmailMessage): Promise<string> {
+        try {
+            const response = await this.transmitEmail(options, message);
+            if (!options) {
+                this.lastSendError = null;
+            }
+            return response;
+        } catch (error) {
+            if (!options) {
+                this.lastSendError = { error: error instanceof Error ? error.message : String(error), ts: Date.now() };
+            }
+            throw error;
+        }
+    }
+
+    async transmitEmail(options: EmailTransportOptions | null, message: EmailMessage): Promise<string> {
         message ||= {};
 
         const useStandardTransport = !options;

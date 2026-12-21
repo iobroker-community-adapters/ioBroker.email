@@ -9,6 +9,12 @@
  */
 import { Adapter, type AdapterOptions } from '@iobroker/adapter-core';
 import type { EmailAdapterConfig, EmailTransportOptions, FilteredNotificationCategory, NotificationMessageObject } from './types';
+type EmailMessage = {
+    from?: string;
+    to?: string;
+    subject?: string;
+    text?: string;
+} | string;
 export declare class EmailAdapter extends Adapter {
     config: EmailAdapterConfig;
     private emailTransport;
@@ -16,6 +22,8 @@ export declare class EmailAdapter extends Adapter {
     private lastMessageText;
     private systemLang;
     private microsoftToken;
+    /** The last email sent with the settings of the instance failed: for the system health of admin */
+    private lastSendError;
     constructor(options?: Partial<AdapterOptions>);
     onStateChange(id: string, state: ioBroker.State | null | undefined): void;
     onMessage(obj: ioBroker.Message): void;
@@ -40,10 +48,11 @@ export declare class EmailAdapter extends Adapter {
     /** Extract the newest message out of a notification messages together with the localized date */
     getNewestMessage(messages: NotificationMessageObject[]): string;
     processMessage(obj: ioBroker.Message): Promise<void>;
-    sendEmail(options: EmailTransportOptions | null, message: {
-        from?: string;
-        to?: string;
-        subject?: string;
-        text?: string;
-    } | string): Promise<string>;
+    /**
+     * Sends an email. The result of an email with the settings of the instance (no options) is kept for the system
+     * health of admin: options of a script are not the problem of the instance.
+     */
+    sendEmail(options: EmailTransportOptions | null, message: EmailMessage): Promise<string>;
+    transmitEmail(options: EmailTransportOptions | null, message: EmailMessage): Promise<string>;
 }
+export {};
