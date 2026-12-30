@@ -130,6 +130,9 @@ command has an effect, e.g. sends an email).
 For other services see documentation of **Nodemailer**: `[https://github.com/nodemailer/nodemailer](https://github.com/nodemailer/nodemailer)`
 
 ## Changelog
+
+### **WORK IN PROGRESS**
+- (copilot) Adapter requires node.js >= 22.22.2 now
 <!--
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
