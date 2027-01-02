@@ -3,16 +3,16 @@
     "Check SSL certificate": "Sprawdzaj certyfikat SSL",
     "Connection settings": "Ustawienia połączenia",
     "Default settings": "Ustawienia domyślne",
-    "From": "Od",
-    "Host": "Gospodarz",
+    "From": "Nadawca",
+    "Host": "Host",
     "Password": "Hasło",
     "Port": "Port",
-    "Send to": "Do",
-    "Service": "Praca",
+    "Send to": "Odbiorca",
+    "Service": "Usługa",
     "SSL connection": "Połączenie SSL",
     "Subject": "Temat",
-    "Test": "Test",
+    "Test": "Testuj",
     "Transport": "Protokół",
     "User": "Użytkownik",
-    "User defined": "Określony przez użytkownika"
+    "User defined": "Własny"
 }

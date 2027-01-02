@@ -1,18 +1,18 @@
 {
-    "Always use STARTTLS": "Завжди використовуйте STARTTLS",
+    "Always use STARTTLS": "Завжди використовувати STARTTLS",
     "Check SSL certificate": "Перевіряти SSL-сертифікат",
     "Connection settings": "Налаштування підключення",
     "Default settings": "Налаштування за замовчуванням",
-    "From": "Від",
+    "From": "Відправник",
     "Host": "Хост",
     "Password": "Пароль",
     "Port": "Порт",
-    "Send to": "до",
+    "Send to": "Одержувач",
     "Service": "Сервіс",
-    "SSL connection": "SSL з'єднання",
+    "SSL connection": "SSL-з’єднання",
     "Subject": "Тема",
-    "Test": "Тест",
-    "Transport": "протокол",
+    "Test": "Перевірити",
+    "Transport": "Протокол",
     "User": "Користувач",
-    "User defined": "Визначено користувачем"
+    "User defined": "Користувацький"
 }

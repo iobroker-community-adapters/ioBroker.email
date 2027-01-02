@@ -1,18 +1,18 @@
 {
     "Always use STARTTLS": "Usa sempre STARTTLS",
-    "Check SSL certificate": "Verifica il certificato SSL",
+    "Check SSL certificate": "Verifica certificato SSL",
     "Connection settings": "Impostazioni di connessione",
     "Default settings": "Impostazioni predefinite",
-    "From": "A partire dal",
-    "Host": "Ospite",
-    "Password": "Parola d'ordine",
+    "From": "Mittente",
+    "Host": "Host",
+    "Password": "Password",
     "Port": "Porta",
-    "Send to": "A",
+    "Send to": "Destinatario",
     "Service": "Servizio",
     "SSL connection": "Connessione SSL",
-    "Subject": "Soggetto",
-    "Test": "Test",
+    "Subject": "Oggetto",
+    "Test": "Prova",
     "Transport": "Protocollo",
     "User": "Utente",
-    "User defined": "Definito dall'utente"
+    "User defined": "Personalizzato"
 }

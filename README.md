@@ -71,7 +71,7 @@ sendTo('email', {
 
 // To send in html format
 sendTo('email', {
-    html: '<p>Embedded image: <img src='cid:image1'/></p>',
+    html: '<p>Embedded image: <img src="cid:image1"/></p>',
     attachments:[
         {
             path: 'path/to/file/image1.jpg',
@@ -125,7 +125,7 @@ command has an effect, e.g. sends an email).
 - Yahoo
 - Yandex
 - Zoho
-- User specific (Server, port and security defined manually)
+- User defined (host, port and security entered manually)
 
 For other services see documentation of **Nodemailer**: `[https://github.com/nodemailer/nodemailer](https://github.com/nodemailer/nodemailer)`
 
@@ -133,6 +133,7 @@ For other services see documentation of **Nodemailer**: `[https://github.com/nod
 
 ### **WORK IN PROGRESS**
 - (copilot) Adapter requires node.js >= 22.22.2 now
+- (@Apollon77) Revised all texts and the translations
 <!--
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**

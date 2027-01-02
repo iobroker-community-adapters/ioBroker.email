@@ -1,18 +1,18 @@
 {
-    "Always use STARTTLS": "Gebruik altijd STARTTLS",
+    "Always use STARTTLS": "Altijd STARTTLS gebruiken",
     "Check SSL certificate": "SSL-certificaat controleren",
     "Connection settings": "Verbindingsinstellingen",
-    "Default settings": "Standaard instellingen",
-    "From": "Van",
-    "Host": "gastheer",
+    "Default settings": "Standaardinstellingen",
+    "From": "Afzender",
+    "Host": "Host",
     "Password": "Wachtwoord",
-    "Port": "Haven",
-    "Send to": "Naar",
+    "Port": "Poort",
+    "Send to": "Ontvanger",
     "Service": "Dienst",
     "SSL connection": "SSL-verbinding",
     "Subject": "Onderwerp",
-    "Test": "Test",
-    "Transport": "Protocollair",
+    "Test": "Testen",
+    "Transport": "Protocol",
     "User": "Gebruiker",
-    "User defined": "Gebruiker gedefinieerde"
+    "User defined": "Aangepast"
 }

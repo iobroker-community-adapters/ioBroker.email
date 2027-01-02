@@ -1,9 +1,9 @@
 {
-  "Authorize this app by visiting this url:": "Autoryzuj tę aplikację, odwiedzając ten adres URL:",
-  "Enter the code from that page here": "Wpisz kod z tej strony tutaj",
-  "Get Microsoft Access": "Uzyskaj dostęp do Microsoft",
-  "Please allow popups in your browser for this page!": "Proszę zezwolić na wyświetlanie wyskakujących okienek w przeglądarce dla tej strony!",
-  "Renew Microsoft Access": "Odnów Microsoft Access",
-  "Successfully authorized. Token valid till %s and will be automatically renewed.": "Pomyślnie autoryzowano. Token ważny do %s i zostanie automatycznie odnowiony.",
-  "Successfully authorized. Token valid till %s but it can expire as the instance is not running.": "Pomyślnie autoryzowano. Token ważny do %s, ale może wygasnąć, ponieważ instancja nie jest uruchomiona."
+  "Authorize this app by visiting this url:": "Autoryzuj tę aplikację pod tym adresem URL:",
+  "Enter the code from that page here": "Wpisz tutaj kod z tej strony",
+  "Get Microsoft Access": "Uzyskaj dostęp Microsoft",
+  "Please allow popups in your browser for this page!": "Zezwól w przeglądarce na wyskakujące okna dla tej strony!",
+  "Renew Microsoft Access": "Odnów dostęp Microsoft",
+  "Successfully authorized. Token valid till %s and will be automatically renewed.": "Autoryzacja zakończona pomyślnie. Token jest ważny do %s i jest odnawiany automatycznie.",
+  "Successfully authorized. Token valid till %s but it can expire as the instance is not running.": "Autoryzacja zakończona pomyślnie. Token jest ważny do %s, ale może wygasnąć, ponieważ instancja nie działa."
 }

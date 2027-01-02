@@ -1,18 +1,18 @@
 {
-    "Always use STARTTLS": "始终使用 STARTTLS：",
+    "Always use STARTTLS": "始终使用 STARTTLS",
     "Check SSL certificate": "检查 SSL 证书",
     "Connection settings": "连接设置",
     "Default settings": "默认设置",
-    "From": "从",
-    "Host": "主办",
+    "From": "发件人",
+    "Host": "主机",
     "Password": "密码",
-    "Port": "港口",
-    "Send to": "至",
+    "Port": "端口",
+    "Send to": "收件人",
     "Service": "服务",
-    "SSL connection": "SSL连接",
+    "SSL connection": "SSL 连接",
     "Subject": "主题",
     "Test": "测试",
     "Transport": "协议",
     "User": "用户",
-    "User defined": "用户自定义"
+    "User defined": "自定义"
 }

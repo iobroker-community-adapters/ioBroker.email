@@ -1,17 +1,17 @@
 {
-    "email": "email",
-    "email_anyInstance": "tutte le istanze",
-    "email_file": "il nome del file (opzionale)",
-    "email_from": "(opzionale)",
+    "email": "e-mail",
+    "email_anyInstance": "Tutte le istanze",
+    "email_file": "nome del file (opzionale)",
+    "email_from": "mittente (opzionale)",
     "email_is_html": "Invia come HTML",
-    "email_log": "il livello di log",
+    "email_log": "livello di log",
     "email_log_debug": "debug",
-    "email_log_error": "errore",
+    "email_log_error": "error",
     "email_log_info": "info",
     "email_log_none": "nessuno",
     "email_log_warn": "avviso",
-    "email_subject": "oggetto (facoltativo)",
+    "email_subject": "oggetto (opzionale)",
     "email_text": "testo",
-    "email_to": "per",
-    "email_tooltip": "Inviare una mail"
+    "email_to": "destinatario",
+    "email_tooltip": "Invia un'e-mail"
 }
