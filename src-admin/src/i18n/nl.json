@@ -1,9 +1,9 @@
 {
-  "Authorize this app by visiting this url:": "Autoriseer deze app via deze URL:",
-  "Enter the code from that page here": "Voer hier de code van die pagina in",
-  "Get Microsoft Access": "Microsoft-toegang aanvragen",
-  "Please allow popups in your browser for this page!": "Sta pop-ups voor deze pagina toe in de browser!",
-  "Renew Microsoft Access": "Microsoft-toegang vernieuwen",
-  "Successfully authorized. Token valid till %s and will be automatically renewed.": "Autorisatie geslaagd. Het token is geldig tot %s en wordt automatisch vernieuwd.",
-  "Successfully authorized. Token valid till %s but it can expire as the instance is not running.": "Autorisatie geslaagd. Het token is geldig tot %s, maar kan verlopen omdat de instantie niet actief is."
+    "Authorize this app by visiting this url:": "Autoriseer deze app via deze URL:",
+    "Enter the code from that page here": "Voer hier de code van die pagina in",
+    "Get Microsoft Access": "Microsoft-toegang aanvragen",
+    "Please allow popups in your browser for this page!": "Sta pop-ups voor deze pagina toe in de browser!",
+    "Renew Microsoft Access": "Microsoft-toegang vernieuwen",
+    "Successfully authorized. Token valid till %s and will be automatically renewed.": "Autorisatie geslaagd. Het token is geldig tot %s en wordt automatisch vernieuwd.",
+    "Successfully authorized. Token valid till %s but it can expire as the instance is not running.": "Autorisatie geslaagd. Het token is geldig tot %s, maar kan verlopen omdat de instantie niet actief is."
 }
