@@ -15,29 +15,29 @@
 
   // src-blockly/i18n/de.json
   var de_default = {
-    email: "email",
+    email: "E-Mail",
     email_anyInstance: "Alle Instanzen",
     email_file: "Dateiname (optional)",
-    email_from: "Von (optional)",
-    email_is_html: "Sende als HTML",
-    email_log: "Loglevel",
-    email_log_debug: "debug",
-    email_log_error: "error",
-    email_log_info: "info",
+    email_from: "Absender (optional)",
+    email_is_html: "Als HTML senden",
+    email_log: "Log-Stufe",
+    email_log_debug: "Debug",
+    email_log_error: "Fehler",
+    email_log_info: "Info",
     email_log_none: "keins",
-    email_log_warn: "warning",
+    email_log_warn: "Warnung",
     email_subject: "Betreff (optional)",
     email_text: "Text",
-    email_to: "An",
-    email_tooltip: "Sende ein E-Mail"
+    email_to: "Empfänger",
+    email_tooltip: "E-Mail senden"
   };
 
   // src-blockly/i18n/en.json
   var en_default = {
     email: "email",
-    email_anyInstance: "all instances",
+    email_anyInstance: "All instances",
     email_file: "file name (optional)",
-    email_from: "from (optional)",
+    email_from: "sender (optional)",
     email_is_html: "Send as HTML",
     email_log: "log level",
     email_log_debug: "debug",
@@ -47,178 +47,178 @@
     email_log_warn: "warning",
     email_subject: "subject (optional)",
     email_text: "text",
-    email_to: "to",
+    email_to: "recipient",
     email_tooltip: "Send an email"
   };
 
   // src-blockly/i18n/es.json
   var es_default = {
     email: "correo electrónico",
-    email_anyInstance: "todas las instancias",
+    email_anyInstance: "Todas las instancias",
     email_file: "nombre de archivo (opcional)",
-    email_from: "(opcional)",
+    email_from: "remitente (opcional)",
     email_is_html: "Enviar como HTML",
     email_log: "nivel de registro",
-    email_log_debug: "depurar",
+    email_log_debug: "debug",
     email_log_error: "error",
     email_log_info: "info",
     email_log_none: "ninguno",
     email_log_warn: "advertencia",
-    email_subject: "tema (opcional)",
+    email_subject: "asunto (opcional)",
     email_text: "texto",
-    email_to: "a",
+    email_to: "destinatario",
     email_tooltip: "Enviar un correo electrónico"
   };
 
   // src-blockly/i18n/fr.json
   var fr_default = {
     email: "e-mail",
-    email_anyInstance: "toutes les instances",
-    email_file: "nom de fichier (facultatif)",
-    email_from: "à partir de (facultatif)",
-    email_is_html: "Envoyer au format HTML",
-    email_log: "le niveau de journal",
+    email_anyInstance: "Toutes les instances",
+    email_file: "nom du fichier (facultatif)",
+    email_from: "expéditeur (facultatif)",
+    email_is_html: "Envoyer en HTML",
+    email_log: "niveau de journalisation",
     email_log_debug: "debug",
-    email_log_error: "erreur",
+    email_log_error: "error",
     email_log_info: "info",
     email_log_none: "aucun",
     email_log_warn: "avertissement",
     email_subject: "objet (facultatif)",
     email_text: "texte",
-    email_to: "pour",
+    email_to: "destinataire",
     email_tooltip: "Envoyer un e-mail"
   };
 
   // src-blockly/i18n/it.json
   var it_default = {
-    email: "email",
-    email_anyInstance: "tutte le istanze",
-    email_file: "il nome del file (opzionale)",
-    email_from: "(opzionale)",
+    email: "e-mail",
+    email_anyInstance: "Tutte le istanze",
+    email_file: "nome del file (opzionale)",
+    email_from: "mittente (opzionale)",
     email_is_html: "Invia come HTML",
-    email_log: "il livello di log",
+    email_log: "livello di log",
     email_log_debug: "debug",
-    email_log_error: "errore",
+    email_log_error: "error",
     email_log_info: "info",
     email_log_none: "nessuno",
     email_log_warn: "avviso",
-    email_subject: "oggetto (facoltativo)",
+    email_subject: "oggetto (opzionale)",
     email_text: "testo",
-    email_to: "per",
-    email_tooltip: "Inviare una mail"
+    email_to: "destinatario",
+    email_tooltip: "Invia un'e-mail"
   };
 
   // src-blockly/i18n/nl.json
   var nl_default = {
     email: "e-mail",
-    email_anyInstance: "alle exemplaren",
-    email_file: "bestand (optioneel)",
-    email_from: "uit (optioneel)",
-    email_is_html: "Versturen als HTML",
-    email_log: "log-niveau",
+    email_anyInstance: "Alle instanties",
+    email_file: "bestandsnaam (optioneel)",
+    email_from: "afzender (optioneel)",
+    email_is_html: "Als HTML verzenden",
+    email_log: "logniveau",
     email_log_debug: "debug",
-    email_log_error: "fout",
+    email_log_error: "error",
     email_log_info: "info",
     email_log_none: "geen",
     email_log_warn: "waarschuwing",
     email_subject: "onderwerp (optioneel)",
     email_text: "tekst",
-    email_to: "naar",
-    email_tooltip: "Stuur een e-mail"
+    email_to: "ontvanger",
+    email_tooltip: "E-mail verzenden"
   };
 
   // src-blockly/i18n/pl.json
   var pl_default = {
     email: "e-mail",
-    email_anyInstance: "wszystkie wystąpienia",
+    email_anyInstance: "Wszystkie instancje",
     email_file: "nazwa pliku (opcjonalnie)",
-    email_from: "z (opcjonalnie)",
+    email_from: "nadawca (opcjonalnie)",
     email_is_html: "Wyślij jako HTML",
-    email_log: "poziom dziennika ",
-    email_log_debug: "debugować",
-    email_log_error: "błąd",
-    email_log_info: "informacje",
-    email_log_none: "nikt",
+    email_log: "poziom logowania",
+    email_log_debug: "debug",
+    email_log_error: "error",
+    email_log_info: "info",
+    email_log_none: "brak",
     email_log_warn: "ostrzeżenie",
     email_subject: "temat (opcjonalnie)",
     email_text: "tekst",
-    email_to: "dla",
+    email_to: "odbiorca",
     email_tooltip: "Wyślij e-mail"
   };
 
   // src-blockly/i18n/pt.json
   var pt_default = {
     email: "e-mail",
-    email_anyInstance: "todas as instâncias",
+    email_anyInstance: "Todas as instâncias",
     email_file: "nome do arquivo (opcional)",
-    email_from: "(opcional)",
-    email_is_html: "Como enviar HTML",
-    email_log: "o nível de log de",
-    email_log_debug: "depurar",
-    email_log_error: "erro",
-    email_log_info: "informações",
+    email_from: "remetente (opcional)",
+    email_is_html: "Enviar como HTML",
+    email_log: "nível de log",
+    email_log_debug: "debug",
+    email_log_error: "error",
+    email_log_info: "info",
     email_log_none: "nenhum",
     email_log_warn: "aviso",
     email_subject: "assunto (opcional)",
     email_text: "texto",
-    email_to: "para",
-    email_tooltip: "Envie um e-mail"
+    email_to: "destinatário",
+    email_tooltip: "Enviar um e-mail"
   };
 
   // src-blockly/i18n/ru.json
   var ru_default = {
-    email: "email",
-    email_anyInstance: "На все драйвера",
-    email_file: "имя файла (не обяз.)",
-    email_from: "от (не обяз.)",
-    email_is_html: "Формат HTML",
-    email_log: "Протокол",
+    email: "e-mail",
+    email_anyInstance: "Все экземпляры",
+    email_file: "имя файла (необязательно)",
+    email_from: "отправитель (необязательно)",
+    email_is_html: "Отправить как HTML",
+    email_log: "уровень журнала",
     email_log_debug: "debug",
-    email_log_error: "ошибка",
-    email_log_info: "инфо",
+    email_log_error: "error",
+    email_log_info: "info",
     email_log_none: "нет",
     email_log_warn: "warning",
-    email_subject: "заголовок (не обяз.)",
-    email_text: "сообщение",
-    email_to: "кому",
-    email_tooltip: "Послать email"
+    email_subject: "тема (необязательно)",
+    email_text: "текст",
+    email_to: "получатель",
+    email_tooltip: "Отправить e-mail"
   };
 
   // src-blockly/i18n/uk.json
   var uk_default = {
-    email: "email",
-    email_anyInstance: "всі екземпляри",
-    email_file: "ім'я файлу (необов'язково)",
-    email_from: "від (необов'язково)",
+    email: "e-mail",
+    email_anyInstance: "Усі екземпляри",
+    email_file: "ім’я файлу (необов’язково)",
+    email_from: "відправник (необов’язково)",
     email_is_html: "Надіслати як HTML",
     email_log: "рівень журналу",
     email_log_debug: "debug",
-    email_log_error: "помилка",
-    email_log_info: "інфо",
+    email_log_error: "error",
+    email_log_info: "info",
     email_log_none: "немає",
     email_log_warn: "попередження",
-    email_subject: "тема (необов'язково)",
+    email_subject: "тема (необов’язково)",
     email_text: "текст",
-    email_to: "кому",
-    email_tooltip: "Надіслати email"
+    email_to: "одержувач",
+    email_tooltip: "Надіслати e-mail"
   };
 
   // src-blockly/i18n/zh-cn.json
   var zh_cn_default = {
     email: "电子邮件",
     email_anyInstance: "所有实例",
-    email_file: "文件名(可选)",
-    email_from: "从(可选)",
-    email_is_html: "发送HTML",
-    email_log: "日志的水平",
-    email_log_debug: "调试",
-    email_log_error: "错误",
-    email_log_info: "的信息",
-    email_log_none: "没有",
-    email_log_warn: "警告",
-    email_subject: "主题(可选)",
+    email_file: "文件名（可选）",
+    email_from: "发件人（可选）",
+    email_is_html: "以 HTML 格式发送",
+    email_log: "日志级别",
+    email_log_debug: "debug",
+    email_log_error: "error",
+    email_log_info: "info",
+    email_log_none: "无",
+    email_log_warn: "warning",
+    email_subject: "主题（可选）",
     email_text: "文本",
-    email_to: "要",
+    email_to: "收件人",
     email_tooltip: "发送电子邮件"
   };
 

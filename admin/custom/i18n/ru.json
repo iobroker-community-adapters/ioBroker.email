@@ -1,10 +1,9 @@
 {
-  "Authorization token exists": "Токен авторизации существует",
-  "Authorize this app by visiting this url:": "Авторизуйте это приложение, перейдя по этой ссылке:",
-  "Enter the code from that page here": "Введите код с этой страницы здесь",
-  "Get Microsoft Access": "Получить Microsoft Access",
-  "Please allow popups in your browser for this page!": "Пожалуйста, разрешите всплывающие окна в вашем браузере для этой страницы!",
-  "Renew Microsoft Access": "Продлить доступ Microsoft",
-  "Successfully authorized. Token valid till %s and will be automatically renewed.": "Авторизация выполнена успешно. Токен действителен до %s и будет автоматически продлен.",
-  "Successfully authorized. Token valid till %s but it can expire as the instance is not running.": "Авторизация выполнена успешно. Токен действителен до %s, но его срок действия может истечь, так как экземпляр не запущен."
+  "Authorize this app by visiting this url:": "Авторизовать это приложение по следующему URL:",
+  "Enter the code from that page here": "Ввести сюда код с этой страницы",
+  "Get Microsoft Access": "Получить доступ Microsoft",
+  "Please allow popups in your browser for this page!": "Разрешить всплывающие окна для этой страницы в браузере!",
+  "Renew Microsoft Access": "Обновить доступ Microsoft",
+  "Successfully authorized. Token valid till %s and will be automatically renewed.": "Авторизация выполнена. Токен действителен до %s и обновляется автоматически.",
+  "Successfully authorized. Token valid till %s but it can expire as the instance is not running.": "Авторизация выполнена. Токен действителен до %s, но может истечь, так как экземпляр не запущен."
 }
