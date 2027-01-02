@@ -1,4 +1,4 @@
 {
-  "Instance:": "Instância:",
-  "You can use %s in the text to display current trigger value or %id to display the triggered object ID": "No texto, %s representa o valor atual do gatilho, %id o ID do objeto acionador, %name o nome dele e %old o valor anterior. Com um número de casas decimais, como %.1s ou %.2old, um número é arredondado; o separador decimal segue a configuração do sistema."
+    "Instance:": "Instância:",
+    "You can use %s in the text to display current trigger value or %id to display the triggered object ID": "No texto, %s representa o valor atual do gatilho, %id o ID do objeto acionador, %name o nome dele e %old o valor anterior. Com um número de casas decimais, como %.1s ou %.2old, um número é arredondado; o separador decimal segue a configuração do sistema."
 }

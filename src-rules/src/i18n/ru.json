@@ -1,4 +1,4 @@
 {
-  "Instance:": "Экземпляр:",
-  "You can use %s in the text to display current trigger value or %id to display the triggered object ID": "В тексте %s означает текущее значение триггера, %id — ID сработавшего объекта, %name — его имя, %old — предыдущее значение. С числом знаков после запятой, например %.1s или %.2old, число округляется; десятичный разделитель берётся из настроек системы."
+    "Instance:": "Экземпляр:",
+    "You can use %s in the text to display current trigger value or %id to display the triggered object ID": "В тексте %s означает текущее значение триггера, %id — ID сработавшего объекта, %name — его имя, %old — предыдущее значение. С числом знаков после запятой, например %.1s или %.2old, число округляется; десятичный разделитель берётся из настроек системы."
 }
